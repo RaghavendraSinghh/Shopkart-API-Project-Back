@@ -3,7 +3,7 @@
 ## Run
     dotnet restore
     dotnet run
-Swagger: http://localhost:5080/swagger   (.NET 10 SDK chahiye; SQLite DB apne aap banta hai)
+Swagger: http://localhost:5080/swagger   (.NET 10 SDK ; SQLite DB)
 
 ## Swagger me test
 1. POST /api/auth/login  -> {"username":"admin","password":"Admin@123"}
